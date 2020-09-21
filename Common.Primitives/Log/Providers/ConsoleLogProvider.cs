@@ -2,11 +2,18 @@
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace Common.Primitives.Log
+namespace Common.Primitives.Log.Providers
 {
-    public class ConsoleLogProvider : ILogProvider
+    internal class ConsoleLogProvider : ILogProvider
     {
         private ConsoleColor DefaultConsoleColor = Console.ForegroundColor;
+
+        public ConsoleLogProvider(LogLevel minimumLogLevel)
+        {
+            MinimumLogLevel = minimumLogLevel;
+        }
+
+        public LogLevel MinimumLogLevel { get; }
 
         public Task LogLineAsync(string line, CancellationToken cancellationToken)
         {

@@ -3,8 +3,10 @@ using System.Threading.Tasks;
 
 namespace Common.Primitives.Log
 {
-    public interface ILogProvider
+    internal interface ILogProvider
     {
+        LogLevel MinimumLogLevel { get; }
+
         Task LogLineAsync(string line, CancellationToken cancellationToken);
     }
 }

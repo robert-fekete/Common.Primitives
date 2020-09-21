@@ -5,7 +5,7 @@ using System.Threading.Tasks;
 
 namespace Common.Primitives.Log
 {
-    public class Logger : ILogger
+    internal class Logger : ILogger
     {
         private const string LINE_TEMPLATE = "{0:MM/dd/yy HH:mm:ss}    [{1, -7}]    {2}";
         private readonly IEnumerable<ILogProvider> logProviders;
@@ -78,16 +78,11 @@ namespace Common.Primitives.Log
 
             foreach(var logProvider in logProviders)
             {
-                await logProvider.LogLineAsync(line, cancellationToken);
+                if ((int)logProvider.MinimumLogLevel <= (int)logLevel)
+                {
+                    await logProvider.LogLineAsync(line, cancellationToken);
+                }
             }
-        }
-
-        private enum LogLevel
-        {
-            Debug,
-            Info,
-            Warning,
-            Error
         }
     }
 }
