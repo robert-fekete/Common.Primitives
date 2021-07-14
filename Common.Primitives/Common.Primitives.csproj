@@ -5,9 +5,17 @@
     <LangVersion>8.0</LangVersion>
     <Nullable>enable</Nullable>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-    <AssemblyVersion>1.0.6.0</AssemblyVersion>
-    <FileVersion>1.0.6.0</FileVersion>
-    <Version>1.0.6</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Version>1.0.0</Version>
+    <Authors>robert-fekete</Authors>
+    <Description>This package includes primitives, mostly interfaces, that other packages builds on.
+
+List of topics:
+- Initializable
+- Log</Description>
+    <PackageId>RF.Common.Primitives</PackageId>
+    <RepositoryUrl>https://github.com/robert-fekete/Common</RepositoryUrl>
   </PropertyGroup>
 
   <ItemGroup>
