@@ -5,7 +5,7 @@
     <LangVersion>8.0</LangVersion>
     <Nullable>enable</Nullable>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-    <Version>1.1.1.0</Version>
+    <Version>1.1.2.1</Version>
     <Authors>robert-fekete</Authors>
     <Description>This package includes primitives, mostly interfaces, that other packages builds on.
 
