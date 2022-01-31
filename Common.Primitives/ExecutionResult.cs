@@ -10,6 +10,7 @@
 
         public Status Status { get; }
         public string? Message { get; }
+        public bool IsSuccessful => Status == Status.Success;
     }
 
     public enum Status
